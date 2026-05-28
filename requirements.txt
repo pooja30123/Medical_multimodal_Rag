@@ -1,0 +1,47 @@
+# ── LLM & Embeddings ───────────────────────────────────────
+google-generativeai>=0.8.0
+google-genai>=1.0.0
+langchain>=0.2.0
+langchain-text-splitters>=0.2.0
+langchain-community>=0.2.0
+
+# ── Image Embeddings (CLIP) ────────────────────────────────
+transformers>=4.40.0
+torch>=2.2.0
+Pillow>=10.0.0
+
+# ── PDF Parsing ────────────────────────────────────────────
+PyMuPDF>=1.24.0
+pdfplumber>=0.11.0
+
+# ── Vector Stores ──────────────────────────────────────────
+chromadb>=0.5.0
+faiss-cpu>=1.8.0
+
+# ── Retrieval ──────────────────────────────────────────────
+rank-bm25>=0.2.2
+sentence-transformers>=3.0.0
+
+# ── API & UI ───────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+streamlit>=1.36.0
+requests>=2.32.0
+
+# ── Utilities ──────────────────────────────────────────────
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+numpy>=1.26.0
+
+# ── Testing & Evaluation ──────────────────────────────────
+pytest>=8.2.0
+ragas>=0.1.10
+datasets>=2.20.0
+
+# ── Notebooks ──────────────────────────────────────────────
+jupyter>=1.0.0
+ipykernel>=6.29.0
+matplotlib>=3.9.0
+
+tf-keras>=2.16.0
